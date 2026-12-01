@@ -2,6 +2,9 @@
 
 **An autonomous drone cinematographer you direct with your voice.**
 
+<p align="center"><img src="docs/images/demo.gif" alt="AI Cameraman demo: dutch angle shot" width="640"><br>
+<em>"Give me a dutch angle on the red crate, something unsettling." The shot the AI designed and flew (simulation; AI judge 5/5).</em></p>
+
 Say *"make the red pillar look powerful"* or *"give me a dutch angle on the crate, something unsettling"*, and the drone decides how to film it and flies the shot. A vision-language model acts as the director of photography; a deterministic flight layer keeps it safe.
 
 > **Status:** v1.0 validated in software-in-the-loop simulation (PX4 + Gazebo). Physical build (Part 2) in progress.
