@@ -1,0 +1,8 @@
+# Ground computer (drone_brain.py, test_runner.py, camera_viewer.py) - Python 3.12
+google-genai
+opencv-python
+numpy
+pillow
+pyttsx3
+SpeechRecognition
+pyaudio

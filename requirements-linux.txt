@@ -1,0 +1,5 @@
+# Vehicle side (shot_server.py, drone_camera.py, random_scene.py) - Ubuntu 24.04
+# Create the venv with --system-site-packages so the Gazebo bindings (gz.transport13, gz.msgs10) are visible.
+mavsdk<4
+opencv-python-headless
+numpy
